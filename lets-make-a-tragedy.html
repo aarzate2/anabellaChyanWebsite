@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Let’s Make a Tragedy | Your Name</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-nav="design-and-code.html">
+
+<main>
+  <section class="page-head">
+    <a class="back-link" href="design-and-code.html#lets-make-a-tragedy">&larr; Back to Design &amp; Code</a>
+    <h1>Let’s Make a Tragedy</h1>
+    <p>[Your one-line hook: what happens at the table, in a sentence that makes people curious.]</p>
+    <ul class="meta" style="margin-top:1.4rem">
+      <li>TTRPG card game</li>
+      <li>1–5 players</li>
+      <li>45–90 min]</li>
+      <li>[Ages 14+]</li>
+    </ul>
+  </section>
+
+  <!-- WHAT IS IT -->
+  <section class="band about" id="what">
+    <div class="wrap">
+      <div class="card-fan" aria-label="Cards from Let’s Make a Tragedy">
+        <!-- Click a side card to bring it forward; click the front card to flip it.
+             The card back comes from cardBack in script.js (or add data-back="images/other-back.png" to one card). -->
+        <div class="play-card c1"><img src="images/Cards/Dream.png" alt="Dream card"></div>
+        <div class="play-card c2"><img src="images/Cards/Society.png" alt="Society card"></div>
+        <div class="play-card c3"><img src="images/Cards/Twist.png" alt="Twist card"></div>
+      </div>
+      <div>
+        <h2>What is it?</h2>
+        <p>[Describe the game in two or three sentences: what kind of stories it tells, who it’s for, and what makes it different from other tabletop games.]</p>
+        <p>[Add a line about why you made it, or what inspired it. Your theatre background could fit nicely here.]</p>
+        <a class="btn alt" href="rulebook.html">Read the rules</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT PLAYS -->
+  <section class="band" id="how">
+    <div class="wrap">
+      <h2 class="section-title">How it plays</h2>
+      <ol class="steps">
+        <li>
+          <div>
+            <h3>Setup</h3>
+            <p>[Explain how a game begins: what players choose or create before the first card is played.]</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Building of the Tragedy</h3>
+            <p>[Explain a typical turn: what players draw, play, and decide.]</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Twist Cards</h3>
+            <p>[Explain how the story grows and how the players’ choices push it toward disaster.]</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Final Fate</h3>
+            <p>[Explain how a game finishes and what the final scene or reveal looks like.]</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- THE CARDS: scrolling gallery, click a card to flip it -->
+  <section class="band deck" id="cards">
+    <div class="wrap">
+      <div class="deck-head">
+        <div>
+          <h2 class="section-title">The cards</h2>
+          <p>Click any card to flip it over. Swipe or use the arrows to see more.</p>
+        </div>
+        <div class="arrows">
+          <button type="button" data-scroll="deck-track" data-dir="-1" aria-label="Scroll left">&larr;</button>
+          <button type="button" data-scroll="deck-track" data-dir="1" aria-label="Scroll right">&rarr;</button>
+        </div>
+      </div>
+      <div class="deck-track" id="deck-track">
+        <!-- To add a card: copy one <figure> block and change the file name and caption.
+             Its back is picked up automatically from images/CardBack/ using the same file name. -->
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/Character.png" alt="Character card"></div>
+          <figcaption>Character</figcaption>
+        </figure>
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/Destiny.png" alt="Destiny card"></div>
+          <figcaption>Destiny</figcaption>
+        </figure>
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/Dream.png" alt="Dream card"></div>
+          <figcaption>Dream</figcaption>
+        </figure>
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/Fall.png" alt="Fall card"></div>
+          <figcaption>Fall</figcaption>
+        </figure>
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/Fate.png" alt="Fate card"></div>
+          <figcaption>Fate</figcaption>
+        </figure>
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/Knowledge.png" alt="Knowledge card"></div>
+          <figcaption>Knowledge</figcaption>
+        </figure>
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/Love.png" alt="Love card"></div>
+          <figcaption>Love</figcaption>
+        </figure>
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/Society.png" alt="Society card"></div>
+          <figcaption>Society</figcaption>
+        </figure>
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/TheRise.png" alt="The Rise card"></div>
+          <figcaption>The Rise</figcaption>
+        </figure>
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/Twist.png" alt="Twist card"></div>
+          <figcaption>Twist</figcaption>
+        </figure>
+        <figure class="deck-item">
+          <div class="deck-card"><img src="images/Cards/World.png" alt="World card"></div>
+          <figcaption>World</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT'S IN THE BOX -->
+  <section class="band more" id="box">
+    <div class="wrap">
+      <h2 class="section-title">What’s in the box</h2>
+      <div class="pillars">
+        <article class="pillar">
+          <span class="num">01</span>
+          <h3>[Card type one]</h3>
+          <p>[What these cards are and how many are in the deck.]</p>
+        </article>
+        <article class="pillar">
+          <span class="num">02</span>
+          <h3>[Card type two]</h3>
+          <p>[What these cards are and how many are in the deck.]</p>
+        </article>
+        <article class="pillar">
+          <span class="num">03</span>
+          <h3>[Rulebook]</h3>
+          <p>[Page count, and anything else that comes with the game.]</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <h2>Find me online</h2>
+    <ul>
+      <li><a href="https://instagram.com/yourname">Instagram</a></li>
+      <li><a href="https://linkedin.com/in/yourname">LinkedIn</a></li>
+      <li><a href="https://github.com/yourname">GitHub</a></li>
+      <li><a href="mailto:you@example.com">Email</a></li>
+    </ul>
+  </div>
+  <small>&copy; 2026 Your Name</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

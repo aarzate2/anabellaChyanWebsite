@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-nav="index.html">
+
+<!-- TOP NAV (copy this block onto every page; move aria-current="page" to the active link) -->
+
+<main>
+  <section class="hero" id="home">
+    <div>
+      <h1>Hi, I’m Anabella. Welcome in.</h1>
+      <p>I’m a developer who loves the mix of art and technology. Have a look around!</p>
+      <a class="btn" href="#hits">See my best work</a>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 400 400" aria-hidden="true">
+        <path d="M60 230C40 120 150 40 250 70s120 110 80 200-170 120-230 60C80 310 70 270 60 230Z" fill="#F8C9C8" stroke="#3A2A1F" stroke-width="4"/>
+        <circle cx="290" cy="110" r="62" fill="#BFE0EC" stroke="#3A2A1F" stroke-width="4"/>
+        <path d="M60 340c40-70 110-80 150-30s-20 70-80 60-70-10-70-30Z" fill="#C9E4C2" stroke="#3A2A1F" stroke-width="4"/>
+      </svg>
+      <div class="hero-photo">
+          <img src="images/IMG_1755.gif" alt="Sasparilla">
+      </div>
+    </div>
+  </section>
+
+  <section class="band about" id="about">
+    <div class="wrap">
+      <div class="portrait">
+        <!-- Replace this text with: <img src="you.jpg" alt="Portrait of Your Name"> -->
+      </div>
+      <div>
+        <h2>A little about me</h2>
+        <p>I’m a second-generation Chinese-Mexican immigrant, and first generation college student! I am currently a senior at Carnegie Mellon University, with a major in Information Systems and two minors in Game Design and Human Computer Interaction. 
+
+I grew up in Honolulu, Hawaii (a fact you will quickly find I bring up often since I love my home state). </p>
+        <p>When I’m not working I enjoy theatre, reading, ice skating, and creating stories and games!</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band hits" id="hits">
+    <div class="hits-head">
+      <div>
+        <h2>The Hits</h2>
+        <p>My favorite projects. Swipe or scroll to see more.</p>
+      </div>
+      <div class="arrows">
+        <button type="button" id="prev" aria-label="Scroll left">&larr;</button>
+        <button type="button" id="next" aria-label="Scroll right">&rarr;</button>
+      </div>
+    </div>
+    <div class="track" id="track" tabindex="0" aria-label="Featured projects">
+      <!-- To use a real photo, replace the text in .photo with: <img src="images/your-photo.jpg" alt="Describe the image"> -->
+      <article class="card">
+        <div class="photo">Project photo</div>
+        <h3>Addams Family</h3>
+        <p>In my time at CMU, I had the opportunity to work on several theatre productions with Scotch'n'Soda Theatre, Including directing The Addams Family Musical!</p>
+        <a href="creative-projects.html#theatre">View project</a>
+      </article>
+      <article class="card">
+        <div class="photo">Project photo</div>
+        <h3>Let's Make a Tragedy</h3>
+        <p>A TTRPG I made from start to finish, focusing on literary tropes of tragedy.</p>
+        <a href="design-and-code.html#lets-make-a-tragedy">View project</a>
+      </article>
+      <article class="card">
+        <div class="photo top"><img src="images/NextToNormal.png" alt="..."></div>
+        <h3>Next to Normal Stage Experience</h3>
+        <p>A sentence or two about what this was, what you did, and what you’re proud of.</p>
+        <a href="creative-projects.html#next-to-normal">View project</a>
+      </article>
+      <article class="card">
+        <div class="photo top"><img src="images/NextToNormal.png" alt="..."></div>
+        <h3>Afterglow</h3>
+        <p>An app my team and I developed to make taking photos at events easier.</p>
+        <a href="design-and-code.html#afterglow">View project</a>
+      </article>
+     <article class="card">
+      <div class="photo contain"><img src="images/IMG_1755.GIF" alt="Sasparilla, the frog/cat character"></div>
+      <h3>Sasparilla</h3>
+      <p>See the frog/cat thing on the top corner of this site? Learn more about her!</p>
+      <a href="#">View project</a>
+    </article>
+    </div>
+  </section>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>

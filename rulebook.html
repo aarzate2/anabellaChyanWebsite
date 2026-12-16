@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rulebook | Let’s Make a Tragedy | Your Name</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="index.html" aria-label="Home">
+    <span class="logo-photo" aria-hidden="true">
+      <!-- Copy the <img> or <video> line from the logo-photo span in index.html and paste it here -->
+    </span>
+    <span>Your Name</span>
+  </a>
+  <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="game-design.html" aria-current="page">Game Design</a></li>
+      <li><a href="ui-ux.html">UI/UX Work</a></li>
+      <li><a href="creative-projects.html">Creative Projects</a></li>
+      <li><a href="coding.html">Coding</a></li>
+      <li><a href="contact.html">Contact Me</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-head">
+    <a class="back-link" href="lets-make-a-tragedy.html">&larr; Back to Let’s Make a Tragedy</a>
+    <h1>The Rulebook</h1>
+    <p>Everything you need to play Let’s Make a Tragedy. Click the book, then use the left and right arrow keys to turn pages.</p>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="book-actions">
+        <a class="btn alt" target="_blank" rel="noopener"
+           href="https://embed.figma.com/proto/sJP7W1XZ74l7JHYBzQ8ks5/Untitled?node-id=73-613&amp;scaling=contain&amp;content-scaling=fixed&amp;starting-point-node-id=73%3A613&amp;page-id=0%3A1&amp;embed-host=share">Open full screen</a>
+      </div>
+
+      <div class="book">
+        <iframe id="rulebook"
+          title="Let’s Make a Tragedy rulebook"
+          src="https://embed.figma.com/proto/sJP7W1XZ74l7JHYBzQ8ks5/Untitled?node-id=73-613&amp;scaling=contain&amp;content-scaling=fixed&amp;starting-point-node-id=73%3A613&amp;page-id=0%3A1&amp;embed-host=share"
+          allowfullscreen></iframe>
+      </div>
+
+      <p class="book-hint">Tip: do not use the UI provided arrows, instead use the ones on your keyboard to navigate or tap sides of page to turn</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <h2>Find me online</h2>
+    <ul>
+      <li><a href="https://instagram.com/yourname">Instagram</a></li>
+      <li><a href="https://linkedin.com/in/yourname">LinkedIn</a></li>
+      <li><a href="https://github.com/yourname">GitHub</a></li>
+      <li><a href="mailto:you@example.com">Email</a></li>
+    </ul>
+  </div>
+  <small>&copy; 2026 Your Name</small>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // "Start reading" puts keyboard focus inside the rulebook so the arrow keys turn pages
+  document.getElementById('start-reading').addEventListener('click', function () {
+    var frame = document.getElementById('rulebook');
+    frame.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    frame.focus();
+  });
+</script>
+</body>
+</html>

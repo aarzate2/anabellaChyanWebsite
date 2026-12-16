@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design &amp; Code | Anabella Chyan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-nav="design-and-code.html">
+
+<main>
+  <section class="page-head">
+    <h1>Design &amp; Code</h1>
+    <p>A few things I’ve designed and built. Jump to a project or scroll through them all.</p>
+    <ul class="jump">
+      <li><a href="#lets-make-a-tragedy">Let’s Make a Tragedy</a></li>
+      <li><a href="#afterglow">Afterglow</a></li>
+      <li><a href="#scooter">Scooter Interface</a></li>
+      <li><a href="#in-progress">In Progress</a></li>
+    </ul>
+  </section>
+
+  <!-- ===================== 01 LET'S MAKE A TRAGEDY ===================== -->
+  <div class="area-head" id="lets-make-a-tragedy">
+    <span class="area-num">01</span>
+    <h2>Let’s Make a Tragedy</h2>
+    <p>A TTRPG I made from start to finish, focusing on literary tropes of tragedy.</p>
+  </div>
+
+  <section class="game-feature">
+    <div class="card-fan" aria-label="Cards from Let’s Make a Tragedy">
+      <!-- Click a side card to bring it forward; click the front card to flip it. -->
+      <div class="play-card c1"><img src="images/Cards/TheRise.png" alt="Sysphus on a card, titled The Rise"></div>
+      <div class="play-card c2"><img src="images/Cards/Fate.png" alt="Fate card"></div>
+      <div class="play-card c3"><img src="images/Cards/Knowledge.png" alt="Knowledge card"></div>
+    </div>
+    <aside class="spec" aria-label="Game details">
+      <h3>At a glance</h3>
+      <dl>
+        <dt>Type</dt><dd>TTRPG card game</dd>
+        <dt>Role</dt><dd>Designer + Artist</dd>
+        <dt>Players</dt><dd>1–5</dd>
+        <dt>Play time</dt><dd>30–60 min</dd>
+        <dt>Format</dt><dd>Card deck + rules</dd>
+      </dl>
+      <a class="btn" href="lets-make-a-tragedy.html">Learn more</a>
+      <a class="btn alt" href="rulebook.html">Read the rules</a>
+    </aside>
+  </section>
+
+  <section class="band" id="pillars">
+    <div class="wrap">
+      <h3 class="section-title">Behind the design</h3>
+      <div class="pillars">
+        <article class="pillar">
+          <span class="num">01</span>
+          <h3>Why do we love Tragedy?</h3>
+          <p>Why do we love Tragedy? Why do we read Romeo and Juliet even though we know the ending? 
+            In this game, players will explore this. They play the role of narrator, working together to tell the tragic story of a Main Character (MC). They go through the cards, and tell the twist and turns of a tragic tale!</p>
+        </article>
+        <article class="pillar">
+          <span class="num">02</span>
+          <h3>How the game works</h3>
+          <p> A tragedy has phases: The introduction, rising action, climax, and resolution. Players use the cards from each phase to drive the story forward. Additionally, at the beginning of the game the users pick a path of tragedy (Doomed Lovers, Inescapable Destiny, Unnatainable Dream, Fall to Knowledge, and Man vs. Society) read the rule book for more information! </p>
+        </article>
+        <article class="pillar">
+          <span class="num">03</span>
+          <h3>What I learned</h3>
+          <p>Translating the concept of tragedy into a playable format taught me the importance of narrative structure and player agency in game design. It couldn't be too linear, or the players wouldn't feel like they had control over the outcome, but also it needed to provide enough structure to guide the storytelling process.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 02 AFTERGLOW ===================== -->
+  <div class="area-head" id="afterglow">
+    <span class="area-num">02</span>
+    <h2>Afterglow</h2>
+    <p>An app my team and I developed to make taking photos at events easier.</p>
+  </div>
+
+  <section class="band coding-feature">
+    <div class="wrap">
+      <ul class="meta">
+        <li>[Language or framework]</li>
+        <li>[Language or framework]</li>
+        <li>[Your role]</li>
+        <li>[Team size]</li>
+        <li>[Year]</li>
+      </ul>
+
+      <div class="window">
+        <div class="window-bar">
+          <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="tabs" role="tablist" aria-label="Afterglow media">
+            <button class="tab" role="tab" id="tab-video" aria-selected="true" aria-controls="panel-video" type="button">demo.mp4</button>
+            <button class="tab" role="tab" id="tab-slides" aria-selected="false" aria-controls="panel-slides" tabindex="-1" type="button">slides</button>
+          </div>
+        </div>
+
+        <div class="panel" id="panel-video" role="tabpanel" aria-labelledby="tab-video">
+          <div class="media">
+            <video controls preload="metadata" playsinline poster="images/afterglow-poster.jpg">
+              <source src="videos/afterglow-demo.mp4" type="video/mp4">
+              Your browser can’t play this video.
+            </video>
+          </div>
+        </div>
+
+        <div class="panel" id="panel-slides" role="tabpanel" aria-labelledby="tab-slides" hidden>
+          <div class="media">
+            <!-- In Google Slides: File > Share > Publish to web > Embed > Publish. Copy the link inside src="...".
+                 Then delete the placeholder div below and paste this in its place:
+                 <iframe src="PASTE_YOUR_SLIDES_LINK_HERE" title="Afterglow slides" allowfullscreen></iframe> -->
+            <div class="embed-placeholder">Your Google Slides deck goes here</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="coding-detail">
+        <div>
+          <h3>What it does</h3>
+          <p>[Describe the app in two or three sentences: the problem it solves and who it’s for.]</p>
+          <a class="btn" href="#">View code</a>
+          <a class="btn alt" href="#">Live demo</a>
+        </div>
+        <div>
+          <h3>How we built it</h3>
+          <p>[Explain the tools and your part of the work, and one challenge you ran into and how you solved it.]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 03 SCOOTER INTERFACE ===================== -->
+  <div class="area-head" id="scooter">
+    <span class="area-num">03</span>
+    <h2>Scooter Interface</h2>
+    <p>[One line about the scooter interface you designed and who it’s for.]</p>
+  </div>
+
+  <section class="band ui-feature">
+    <div class="wrap">
+      <ul class="meta">
+        <li>[Figma]</li>
+        <li>[Your role]</li>
+        <li>[Year]</li>
+      </ul>
+
+      <div class="screens">
+        <!-- Swap each "Screen" for: <img src="images/scooter/screen-1.png" alt="Describe the screen"> -->
+        <div class="phone">Screen</div>
+        <div class="phone">Screen</div>
+        <div class="phone">Screen</div>
+      </div>
+
+      <div class="coding-detail">
+        <div>
+          <h3>The problem</h3>
+          <p>[Describe who the interface is for and the problem you set out to solve.]</p>
+          <a class="btn" href="#">View prototype</a>
+          <a class="btn alt" href="#">Case study</a>
+        </div>
+        <div>
+          <h3>My process</h3>
+          <p>[Explain your research, sketches, and testing, and what changed because of what you learned.]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 04 IN PROGRESS ===================== -->
+  <div class="area-head" id="in-progress">
+    <span class="area-num">04</span>
+    <h2>In progress</h2>
+    <p>Projects I’m still working on. Check back soon.</p>
+  </div>
+
+  <section class="band more">
+    <div class="wrap">
+      <ul class="repos">
+        <!-- To add a project, copy one <li class="repo"> block. When it's finished, give it its own section above. -->
+        <li class="repo">
+          <div>
+            <h3>[Project name]</h3>
+            <ul class="langs"><li>[Type]</li><li>[Tool]</li></ul>
+          </div>
+          <p>[One line about what it is and where it stands.]</p>
+          <span class="go">In progress</span>
+        </li>
+        <li class="repo">
+          <div>
+            <h3>[Project name]</h3>
+            <ul class="langs"><li>[Type]</li><li>[Tool]</li></ul>
+          </div>
+          <p>[One line about what it is and where it stands.]</p>
+          <span class="go">In progress</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
