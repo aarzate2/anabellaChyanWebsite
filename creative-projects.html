@@ -11,25 +11,6 @@
 </head>
 <body data-nav="creative-projects.html">
 
-<!-- TOP NAV (copy this block onto every page; move aria-current="page" to the active link) -->
-<header class="nav">
-  <a class="logo" href="index.html" aria-label="Home">
-    <span class="logo-photo" aria-hidden="true">
-      <img src="images/IMG_1755.GIF" alt="Sasparilla">
-    </span>
-    <span>Anabella Chyan</span>
-  </a>
-  <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-  <nav id="site-nav" aria-label="Main">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="design-and-code.html">Design &amp; Code</a></li>
-      <li><a href="creative-projects.html" aria-current="page">Creative Projects</a></li>
-      <li><a href="contact.html">Contact Me</a></li>
-    </ul>
-  </nav>
-</header>
-
 <main>
   <section class="page-head">
     <h1>Creative Projects</h1>
@@ -56,8 +37,8 @@
     </div>
   </section>
 
-  <!-- PROJECT 2 (copy this block for more projects; change the color class to pink, blue, or green) -->
-  <section class="band project blue" id="project-two">
+  <!-- PROJECT 2 (the home page card links here with creative-projects.html#next-to-normal) -->
+  <section class="band project blue" id="next-to-normal">
     <div class="wrap">
       <h2>Next to Normal Creative Experience</h2>
       <ul class="meta">
@@ -89,20 +70,42 @@
       </div>
     </div>
   </section>
-</main>
 
-<!-- BOTTOM BAR (copy this block onto every page) -->
-<footer class="foot">
-  <div class="foot-in">
-    <h2>Find me online</h2>
-    <ul>
-      <li><a href="https://www.linkedin.com/in/anabella-chyan/">LinkedIn</a></li>
-      <li><a href="tel:6502082600">Phone number</a></li>
-      <li><a href="mailto:anabellachyan@gmail.com">Email</a></li>
-    </ul>
-  </div>
-  <small>&copy; 2026 Anabella Chyan</small>
-</footer>
+  <!-- PROJECT 4: SASPARILLA (the home page card links here with creative-projects.html#sasparilla) -->
+  <section class="band project pink" id="sasparilla">
+    <div class="wrap">
+      <div class="character">
+        <div class="toybox">
+          <span class="toybox-badge" aria-hidden="true">NEW!</span>
+          <div class="toybox-hole" aria-hidden="true"></div>
+          <div class="toybox-banner" aria-hidden="true">Sasparilla</div>
+          <!-- To make the GIF fill the whole window instead of fitting inside it, change the class below to "toybox-window fill" -->
+          <div class="toybox-window">
+            <img src="images/IMG_1755.GIF" alt="Sasparilla, the frog/cat character">
+          </div>
+          <div class="toybox-foot">Don't be afraid to be different!</div>
+        </div>
+        <div>
+          <h2>Sasparilla</h2>
+          <p>[Introduce Sasparilla: who she is and what makes her special.]</p>
+          <p>[Share her backstory or personality, or how you came up with her.]</p>
+          <dl class="facts">
+            <dt>Species</dt><dd>Frog/cat thing</dd>
+            <dt>Personality</dt><dd> Confident and sunny</dd>
+            <dt>Likes</dt><dd>[A few things]</dd>
+            <dt>Dislikes</dt><dd>[A few things]</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="gallery">
+        <!-- Swap each placeholder for: <img src="images/creative-projects/sasparilla-1.png" alt="Describe the image"> -->
+        <div class="photo">Sketch or art</div>
+        <div class="photo">Sketch or art</div>
+        <div class="photo">Sketch or art</div>
+      </div>
+    </div>
+  </section>
+</main>
 
 <script src="script.js"></script>
 </body>
