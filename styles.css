@@ -325,3 +325,37 @@ button.btn{font:inherit;font-weight:700;color:#2A1A10;cursor:pointer}
   html{scroll-behavior:auto}
   .btn{transition:none}
 }
+
+/* ---------- Video play button ---------- */
+.play-btn{position:absolute;left:50%;top:50%;z-index:2;transform:translate(-50%,-50%);width:96px;height:96px;display:grid;place-items:center;padding:0;cursor:pointer;
+  background:var(--accent);border:3px solid var(--ink);border-radius:58% 42% 46% 54% / 46% 56% 44% 54%;box-shadow:5px 5px 0 var(--ink)}
+.play-btn::before{content:"";margin-left:9px;border-style:solid;border-width:17px 0 17px 28px;border-color:transparent transparent transparent var(--ink)}
+.play-btn:hover{background:var(--pink)}
+.media.playing .play-btn{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .play-btn{transition:transform .2s}
+  .play-btn:hover{transform:translate(-50%,-50%) rotate(-6deg) scale(1.07)}
+}
+
+/* ---------- Contact page ---------- */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
+.contact-links{display:grid;gap:1.6rem;list-style:none;margin:0;padding:0}
+.contact-link{display:block;padding:1.3rem 1.6rem;text-decoration:none;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.contact-links li:nth-child(1) .contact-link{background:var(--pink);border-radius:28px 28px 90px 28px}
+.contact-links li:nth-child(2) .contact-link{background:var(--blue);border-radius:90px 28px 28px 28px}
+.contact-links li:nth-child(3) .contact-link{background:var(--green);border-radius:28px 90px 28px 28px}
+.contact-link small{display:block;font-weight:700;margin-bottom:.2rem}
+.contact-link strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.25rem;line-height:1.25;overflow-wrap:anywhere}
+@media (prefers-reduced-motion:no-preference){
+  .contact-link{transition:transform .15s,box-shadow .15s}
+  .contact-link:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
+}
+.form-card{position:relative;padding:2.2rem 1.6rem 1.6rem;background:var(--accent);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);border-radius:28px 90px 28px 28px}
+.form-card h2{font-size:1.8rem;margin-bottom:1.2rem}
+.field{display:grid;gap:.35rem;margin-bottom:1.1rem}
+.field label{font-weight:700}
+.field input,.field textarea{width:100%;padding:.65rem .85rem;font:inherit;color:var(--ink);background:var(--bg);border:3px solid var(--ink);border-radius:14px}
+.field textarea{min-height:150px;resize:vertical}
+.form-card .btn{background:var(--pink)}
+.form-note{margin:1rem 0 0;font-weight:500}
+@media (max-width:760px){.contact{grid-template-columns:1fr}}
