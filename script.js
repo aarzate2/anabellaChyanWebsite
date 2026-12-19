@@ -4,7 +4,7 @@
 // ============================================================
 var SITE = {
   name: 'Anabella Chyan',
-  logoImg: 'images/IMG_1755.GIF',
+  logoImg: 'images/IMG_1755.gif',
   logoAlt: 'Sasparilla',
   cardBackFolder: 'images/CardBack/', // each card's back is found here, using the same file name as its front
   cardBack: 'images/CardBack.png',    // optional: one shared back, used for any card without its own
@@ -205,5 +205,38 @@ document.querySelectorAll('[role="tablist"]').forEach(function (list) {
       if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
       if (next) { e.preventDefault(); select(next); next.focus(); }
     });
+  });
+});
+
+// Big play button in the middle of any video frame (.media)
+document.querySelectorAll('.media > video').forEach(function (video) {
+  var frame = video.parentNode;
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'play-btn';
+  btn.setAttribute('aria-label', 'Play video');
+  frame.appendChild(btn);
+  btn.addEventListener('click', function () {
+    var p = video.play();
+    if (p && p.catch) p.catch(function () {});
+  });
+  video.addEventListener('play', function () { frame.classList.add('playing'); });
+  video.addEventListener('pause', function () { frame.classList.remove('playing'); });
+  video.addEventListener('ended', function () { frame.classList.remove('playing'); });
+});
+
+// Contact form: opens the visitor's email app with the message filled in
+document.querySelectorAll('form[data-mailto]').forEach(function (form) {
+  var note = form.querySelector('.form-note');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var to = form.getAttribute('data-mailto');
+    var name = form.elements['name'].value;
+    var email = form.elements['email'].value;
+    var message = form.elements['message'].value;
+    var subject = 'Portfolio message from ' + name;
+    var body = message + '\n\n' + name + '\n' + email;
+    window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    if (note) note.textContent = 'Your email app should open with the message ready to send. If nothing happens, email me directly at ' + to + '.';
   });
 });
