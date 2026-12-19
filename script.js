@@ -4,7 +4,7 @@
 // ============================================================
 var SITE = {
   name: 'Anabella Chyan',
-  logoImg: 'images/IMG_1755.gif',
+  logoImg: 'images/IMG_1755.GIF',
   logoAlt: 'Sasparilla',
   cardBackFolder: 'images/CardBack/', // each card's back is found here, using the same file name as its front
   cardBack: 'images/CardBack.png',    // optional: one shared back, used for any card without its own
