@@ -225,22 +225,6 @@ document.querySelectorAll('.media > video').forEach(function (video) {
   video.addEventListener('ended', function () { frame.classList.remove('playing'); });
 });
 
-// Contact form: opens the visitor's email app with the message filled in
-document.querySelectorAll('form[data-mailto]').forEach(function (form) {
-  var note = form.querySelector('.form-note');
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var to = form.getAttribute('data-mailto');
-    var name = form.elements['name'].value;
-    var email = form.elements['email'].value;
-    var message = form.elements['message'].value;
-    var subject = 'Portfolio message from ' + name;
-    var body = message + '\n\n' + name + '\n' + email;
-    window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    if (note) note.textContent = 'Your email app should open with the message ready to send. If nothing happens, email me directly at ' + to + '.';
-  });
-});
-
 // Sticky "jump to a section" bar: built from any element that has an id and data-jump="Label"
 (function () {
   var targets = Array.prototype.slice.call(document.querySelectorAll('[data-jump][id]'));

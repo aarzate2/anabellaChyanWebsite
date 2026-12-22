@@ -389,3 +389,12 @@ button.btn{font:inherit;font-weight:700;color:#2A1A10;cursor:pointer}
 /* Footer link buttons: drop shadow */
 .foot ul a{box-shadow:3px 3px 0 var(--pink)}
 .foot ul a:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--pink)}
+
+/* ---------- Contact form feedback (Formspree) ---------- */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-card [data-fs-error]{color:#6b1020;font-weight:700;font-size:.95rem}
+.form-card .field [data-fs-field][aria-invalid="true"]{border-color:#b3261e}
+.form-card [data-fs-success][data-fs-active],.form-card [data-fs-error=""][data-fs-active]{margin-top:1rem;padding:.8rem 1rem;color:var(--ink);
+  font-size:1rem;font-weight:700;border:3px solid var(--ink);border-radius:14px}
+.form-card [data-fs-success][data-fs-active]{background:var(--green)}
+.form-card [data-fs-error=""][data-fs-active]{background:var(--pink)}
