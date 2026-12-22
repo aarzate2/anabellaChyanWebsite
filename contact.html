@@ -14,7 +14,7 @@
 <main>
   <section class="page-head">
     <h1>Contact Me</h1>
-    <p>Want to work together, have questions about one of my projects, or just want to say hi? I’d love to hear from you!</p>
+    <p>Want to work together, talk about a project, or just say hi? I’d love to hear from you.</p>
   </section>
 
   <section class="band" style="padding-top:1rem">
@@ -42,23 +42,29 @@
         </li>
       </ul>
 
-      <!-- Message form: opens the visitor's email app with everything filled in -->
-      <form class="form-card" data-mailto="anabellachyan@gmail.com">
+      <!-- Message form: sent to Formspree (AJAX), which emails each message to me -->
+      <form class="form-card" id="contact-form">
         <h2>Send me a message</h2>
         <div class="field">
           <label for="name">Your name</label>
-          <input id="name" name="name" type="text" autocomplete="name" required>
+          <input id="name" name="name" type="text" autocomplete="name" required data-fs-field>
+          <span data-fs-error="name"></span>
         </div>
         <div class="field">
           <label for="email">Your email</label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
+          <input id="email" name="email" type="email" autocomplete="email" required data-fs-field>
+          <span data-fs-error="email"></span>
         </div>
         <div class="field">
           <label for="message">Message</label>
-          <textarea id="message" name="message" required></textarea>
+          <textarea id="message" name="message" required data-fs-field></textarea>
+          <span data-fs-error="message"></span>
         </div>
-        <button class="btn" type="submit">Send message</button>
-        <p class="form-note" role="status"></p>
+        <!-- Hidden spam trap: real visitors never see or fill this in -->
+        <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn" type="submit" data-fs-submit-btn>Send message</button>
+        <div data-fs-success>Thanks for your message! I’ll get back to you soon.</div>
+        <div data-fs-error></div>
       </form>
 
     </div>
@@ -66,5 +72,11 @@
 </main>
 
 <script src="script.js"></script>
+<script>
+  // Formspree AJAX: submits the form without leaving the page and shows the success / error messages
+  window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+  formspree('initForm', { formElement: '#contact-form', formId: 'mgayngpw' });
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
 </body>
 </html>

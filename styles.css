@@ -5,7 +5,7 @@
   --serif:"Young Serif",Georgia,"Times New Roman",serif;
   --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h,72px) + var(--bar-h,0px) + 16px)}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.65;overflow-x:hidden}
 a{color:inherit}
@@ -116,7 +116,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0}
 .project.blue{background:var(--blue)}
 .project.green{background:var(--green)}
 .project h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:1rem}
-.project p{max-width:62ch;margin:0 0 1rem}
+.project p{max-width:none;margin:0 0 1rem}
 .meta{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0 0 1.4rem}
 .meta li{background:var(--bg);border:2px solid var(--ink);padding:.2rem .9rem;border-radius:999px 999px 999px 8px;font-weight:500}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem;margin-top:1.8rem}
@@ -257,8 +257,7 @@ button.btn{font:inherit;font-weight:700;color:#2A1A10;cursor:pointer}
   box-shadow:4px 4px 0 var(--ink);font-weight:700;text-decoration:none;transition:transform .15s,box-shadow .15s}
 .jump li:nth-child(2) a{background:var(--blue)}
 .jump li:nth-child(3) a{background:var(--green)}
-.jump li:nth-child(4n) a{background:var(--bg)}
-.jump a:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.jump a:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink);background:var(--accent)}
 .area-head{max-width:1100px;margin:0 auto;padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,2.5rem) 1.6rem}
 .area-head h2{font-size:clamp(2.4rem,6vw,4rem)}
 .area-head p{max-width:50ch;margin:.8rem 0 0;font-size:1.15rem}
@@ -359,3 +358,43 @@ button.btn{font:inherit;font-weight:700;color:#2A1A10;cursor:pointer}
 .form-card .btn{background:var(--pink)}
 .form-note{margin:1rem 0 0;font-weight:500}
 @media (max-width:760px){.contact{grid-template-columns:1fr}}
+
+/* ---------- Photos that text wraps around ---------- */
+.project .wrap{display:flow-root}
+.photo.float-left,.photo.float-right{width:min(30%,320px);aspect-ratio:3/2}
+.photo.float-left{float:left;clear:left;margin:.3rem 1.8rem 1rem 0}
+.photo.float-right{float:right;clear:right;margin:.3rem 0 1rem 1.8rem}
+.photo.shape-1{border-radius:62% 38% 70% 30% / 40% 55% 45% 60%}
+.photo.shape-2{border-radius:30% 70% 40% 60% / 60% 40% 60% 40%}
+.photo.shape-3{border-radius:14px 70% 14px 70%}
+@media (max-width:900px){
+  .photo.float-left,.photo.float-right{width:min(36%,320px);clear:both}
+}
+@media (max-width:700px){
+  .photo.float-left,.photo.float-right{float:none;clear:none;width:100%;margin:1rem 0}
+}
+
+/* ---------- Sticky "jump to a section" bar ---------- */
+.section-bar{position:sticky;top:var(--nav-h,72px);z-index:8;display:flex;gap:.6rem;overflow-x:auto;scrollbar-width:none;
+  padding:.55rem clamp(1rem,4vw,2.5rem);background:var(--bg);border-bottom:3px solid var(--ink)}
+.section-bar::-webkit-scrollbar{display:none}
+.section-bar a{flex:none;padding:.25rem 1rem;font-weight:700;text-decoration:none;background:var(--pink);border:2px solid var(--ink);
+  border-radius:999px 999px 999px 8px;box-shadow:3px 3px 0 var(--ink)}
+.section-bar a:nth-child(3n+2){background:var(--blue)}
+.section-bar a:nth-child(3n){background:var(--green)}
+.section-bar a:hover,.section-bar a.active{background:var(--accent)}
+.section-bar a:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+@media (prefers-reduced-motion:no-preference){.section-bar a{transition:background .15s}}
+
+/* Footer link buttons: drop shadow */
+.foot ul a{box-shadow:3px 3px 0 var(--pink)}
+.foot ul a:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--pink)}
+
+/* ---------- Contact form feedback (Formspree) ---------- */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-card [data-fs-error]{color:#6b1020;font-weight:700;font-size:.95rem}
+.form-card .field [data-fs-field][aria-invalid="true"]{border-color:#b3261e}
+.form-card [data-fs-success][data-fs-active],.form-card [data-fs-error=""][data-fs-active]{margin-top:1rem;padding:.8rem 1rem;color:var(--ink);
+  font-size:1rem;font-weight:700;border:3px solid var(--ink);border-radius:14px}
+.form-card [data-fs-success][data-fs-active]{background:var(--green)}
+.form-card [data-fs-error=""][data-fs-active]{background:var(--pink)}

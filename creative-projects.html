@@ -17,8 +17,10 @@
     <p>Theatre, art, and other projects I've worked on. Here’s a closer look at each one.</p>
   </section>
 
+  <!-- The sticky bar under the top nav is built from data-jump="..." on each section below. -->
+
   <!-- PROJECT 1: THEATRE (the home page card links here with creative-projects.html#theatre) -->
-  <section class="band project pink" id="theatre">
+  <section class="band project pink" id="theatre" data-jump="Addams Family">
     <div class="wrap">
       <h2>Addams Family</h2>
       <ul class="meta">
@@ -26,19 +28,20 @@
         <li>Scotch'n'Soda Theatre</li>
         <li>2026</li>
       </ul>
-      <p>Describe the show and what it was about. Then explain what you did: the choices you made, who you worked with, and what you learned or are proud of.</p>
-      <p>Add a second paragraph here if you’d like to share more about the process or the result.</p>
-      <div class="gallery">
-        <!-- Swap each placeholder for: <img src="images/creative-projects/theatre-1.jpg" alt="Describe the image"> -->
-        <div class="photo">Photo</div>
-        <div class="photo">Photo</div>
-        <div class="photo">Photo</div>
-      </div>
+      <!-- Photos float beside the text. Each photo goes right before the paragraph it should sit next to.
+           Change float-right / float-left to move a photo to the other side. -->
+      <div class="photo float-right shape-1"><img src="images/Dance.JPG" alt="Two actors dancing"></div>
+      <p>The Addams Family is, by nature, a little kooky and unapologetically weird. But beneath the darkness and camp lies a story about something we all know well: the people we love and the lengths we will go for them.</p>
+      <div class="photo float-left shape-2"><img src="images/AddamsAll.JPG" alt="Addams Family cast"></div>
+      <p>In bringing the show to life, my team and I wanted to embrace the contrast between the Addamses’ dark, delightfully unconventional world and the Beinekes’ bright, seemingly ordinary one. Beneath the bizarre circumstances, each character is grappling with the same question: how do you hold on to who you are while making room for the people you love?</p>
+      <div class="photo float-right shape-3"><img src="images/Secrets.JPG" alt="Actor playing Alice Beineke next to actor playing Morticia"></div>
+      <p>As director, my job was to hold the vision for the show while making space for everyone else’s ideas. I worked closely with choreographers, music directors, tech designers and implementers, and a cast of incredible actors, building the production together from the first rehearsal to closing night. I believe the best moments came from that exchange, from a choreographer’s idea reshaping a scene to an actor’s bold choice making a character feel more alive.</p>
+      <p>Every rehearsal started from two commitments: health and safety first, and an inclusive environment. That meant pacing demanding rehearsals, looking after bodies and voices, and making it easy for anyone to speak up when something didn’t feel right. A cast that feels safe, welcome, and valued takes bigger creative risks, and that trust is as much a part of the show as anything on stage.</p>
     </div>
   </section>
 
   <!-- PROJECT 2 (the home page card links here with creative-projects.html#next-to-normal) -->
-  <section class="band project blue" id="next-to-normal">
+  <section class="band project blue" id="next-to-normal" data-jump="Next to Normal">
     <div class="wrap">
       <h2>Next to Normal Creative Experience</h2>
       <ul class="meta">
@@ -54,7 +57,7 @@
   </section>
 
   <!-- PROJECT 3 -->
-  <section class="band project green" id="project-three">
+  <section class="band project green" id="project-three" data-jump="Alice By Heart">
     <div class="wrap">
       <h2>Alice By Heart</h2>
       <ul class="meta">
@@ -72,7 +75,7 @@
   </section>
 
   <!-- PROJECT 4: SASPARILLA (the home page card links here with creative-projects.html#sasparilla) -->
-  <section class="band project pink" id="sasparilla">
+  <section class="band project pink" id="sasparilla" data-jump="Sasparilla">
     <div class="wrap">
       <div class="character">
         <div class="toybox">
