@@ -4,7 +4,7 @@
 // ============================================================
 var SITE = {
   name: 'Anabella Chyan',
-  logoImg: 'images/IMG_1755.GIF',
+  logoImg: 'images/IMG_1755.gif',
   logoAlt: 'Sasparilla',
   cardBackFolder: 'images/CardBack/', // each card's back is found here, using the same file name as its front
   cardBack: 'images/CardBack.png',    // optional: one shared back, used for any card without its own
@@ -240,3 +240,56 @@ document.querySelectorAll('form[data-mailto]').forEach(function (form) {
     if (note) note.textContent = 'Your email app should open with the message ready to send. If nothing happens, email me directly at ' + to + '.';
   });
 });
+
+// Sticky "jump to a section" bar: built from any element that has an id and data-jump="Label"
+(function () {
+  var targets = Array.prototype.slice.call(document.querySelectorAll('[data-jump][id]'));
+  var header = document.querySelector('header.nav');
+  if (!targets.length || !header) return;
+
+  var bar = document.createElement('nav');
+  bar.className = 'section-bar';
+  bar.setAttribute('aria-label', 'Jump to a section');
+  var links = targets.map(function (t) {
+    var a = document.createElement('a');
+    a.href = '#' + t.id;
+    a.textContent = t.getAttribute('data-jump');
+    bar.appendChild(a);
+    return a;
+  });
+  header.insertAdjacentElement('afterend', bar);
+
+  var root = document.documentElement;
+  function sizes() {
+    root.style.setProperty('--nav-h', header.offsetHeight + 'px');
+    root.style.setProperty('--bar-h', bar.offsetHeight + 'px');
+  }
+  sizes();
+  window.addEventListener('resize', sizes);
+  if (window.ResizeObserver) new ResizeObserver(sizes).observe(header); // menu opening changes the header height
+
+  var shown = -2;
+  function spy() {
+    var line = header.offsetHeight + bar.offsetHeight + 24;
+    var current = -1;
+    targets.forEach(function (t, i) { if (t.getBoundingClientRect().top <= line) current = i; });
+    if (current === shown) return;
+    shown = current;
+    links.forEach(function (a, i) {
+      a.classList.toggle('active', i === current);
+      if (i === current) {
+        a.setAttribute('aria-current', 'true');
+        bar.scrollLeft = a.offsetLeft - bar.clientWidth / 2 + a.offsetWidth / 2; // keep it visible on small screens
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () { spy(); ticking = false; });
+  }, { passive: true });
+  spy();
+})();
