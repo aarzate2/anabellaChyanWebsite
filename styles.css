@@ -398,3 +398,13 @@ button.btn{font:inherit;font-weight:700;color:#2A1A10;cursor:pointer}
   font-size:1rem;font-weight:700;border:3px solid var(--ink);border-radius:14px}
 .form-card [data-fs-success][data-fs-active]{background:var(--green)}
 .form-card [data-fs-error=""][data-fs-active]{background:var(--pink)}
+
+/* Portrait photos that text wraps around (add "tall" next to float-left / float-right) */
+.photo.float-left.tall,.photo.float-right.tall{width:min(24%,260px);aspect-ratio:2/3}
+.photo.shape-arch{border-radius:999px 999px 18px 18px}
+@media (max-width:900px){
+  .photo.float-left.tall,.photo.float-right.tall{width:min(30%,260px)}
+}
+@media (max-width:700px){
+  .photo.float-left.tall,.photo.float-right.tall{width:min(70%,320px);margin:1rem auto}
+}
