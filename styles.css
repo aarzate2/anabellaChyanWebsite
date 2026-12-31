@@ -64,7 +64,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0}
 .portrait{aspect-ratio:1;max-width:340px;width:100%;justify-self:center;background:var(--pink);border:3px solid var(--ink);
   border-radius:58% 42% 46% 54% / 46% 56% 44% 54%;display:grid;place-items:center;overflow:hidden;text-align:center;
   font-weight:500;padding:1rem;transform:rotate(-4deg)}
-.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait{position:relative;padding:0}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .about h2{font-size:clamp(2rem,4.5vw,3rem);margin-bottom:1rem}
 .about p{margin:0 0 1rem;max-width:60ch}
 .tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.2rem 0 0}
@@ -398,3 +399,47 @@ button.btn{font:inherit;font-weight:700;color:#2A1A10;cursor:pointer}
   font-size:1rem;font-weight:700;border:3px solid var(--ink);border-radius:14px}
 .form-card [data-fs-success][data-fs-active]{background:var(--green)}
 .form-card [data-fs-error=""][data-fs-active]{background:var(--pink)}
+
+/* Portrait photos that text wraps around (add "tall" next to float-left / float-right) */
+.photo.float-left.tall,.photo.float-right.tall{width:min(24%,260px);aspect-ratio:2/3}
+.photo.shape-arch{border-radius:999px 999px 18px 18px}
+@media (max-width:900px){
+  .photo.float-left.tall,.photo.float-right.tall{width:min(30%,260px)}
+}
+@media (max-width:700px){
+  .photo.float-left.tall,.photo.float-right.tall{width:min(70%,320px);margin:1rem auto}
+}
+
+/* ---------- Design & Code: each project gets its own colored block ---------- */
+.proj{border-top:3px solid var(--ink)}
+.proj-blue{background:var(--blue)}
+.proj-pink{background:var(--pink)}
+.proj-green{background:var(--green)}
+.proj-lilac{background:var(--accent)}
+.proj-lilac .area-num{background:var(--bg)}
+.proj .coding-feature,.proj .ui-feature,.proj .more{background:none;border:0}
+.media.tall{aspect-ratio:auto;height:min(78vh,720px)}
+
+/* Figma prototype embeds (two flows side by side) */
+.protos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(1.5rem,4vw,3rem);margin-top:2rem;align-items:start}
+.proto{display:flex;flex-direction:column;gap:.9rem;width:100%;max-width:460px;margin:0;justify-self:center}
+.proto h3{font-size:1.4rem}
+.proto p{margin:.2rem 0 0}
+.proto-frame{position:relative;width:100%;aspect-ratio:var(--ratio,9/16);background:var(--ink);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);border-radius:24px;overflow:hidden}
+.proto-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.proto .btn{align-self:flex-start;padding:.45rem 1.2rem;margin-left:0}
+
+/* ---------- Project stats, button notes, and lists ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.2rem;max-width:980px;margin:2.5rem auto 0}
+.stat{padding:1rem 1.1rem 1.1rem;background:var(--bg);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);border-radius:24px 24px 24px 6px}
+.stat:nth-child(even){border-radius:24px 24px 6px 24px}
+.stat strong{display:block;font-family:var(--serif);font-weight:400;font-size:2.1rem;line-height:1.1}
+.stat span{display:block;margin-top:.2rem;font-size:.95rem}
+.stats-note{max-width:980px;margin:.9rem auto 0;font-size:.95rem}
+.coding-detail .btn-note{margin:.4rem 0 0;font-size:.95rem}
+.coding-detail h3:not(:first-child){margin-top:1.6rem}
+.changes{margin:0;padding-left:1.2rem}
+.changes li{margin-bottom:.5rem}
+
+/* Document frames (Google Doc / PDF): white background so no dark bar shows beside the page */
+.media.tall,.media.tall iframe{background:#fff}
